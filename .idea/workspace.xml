@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e706fc38-f04c-4e14-bd4f-f73ddcc4e93e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/pythonProject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/BONUS/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/BONUS/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/BONUS/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/BONUS/t4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/BONUS/t5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/Bonus/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/Bonus/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/Bonus/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/Bonus/t4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/Bonus/t5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T1/task1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T1/task2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T1/task3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T1/task4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T2/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T2/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T2/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T2/t4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T3/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T3/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T3/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L1/T3/t4_s.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T1/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T1/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T1/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t6.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t7.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t8.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T2/t9.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T3/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T3/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T3/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T3/t4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L2/T3/t5_s.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T1/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T1/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T1/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T2/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T2/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T2/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T3/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T4/t1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T4/t2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T4/t3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T4/t4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T4/t5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/L3/T4/t6.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/M1/url.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Experiment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/P2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Project.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Project_Game/Lost_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_10.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_11.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_12.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_13.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_14.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_15.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_16.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_17.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_18.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_19.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_6.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_7.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_8.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/Task_9.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task/п.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2VIwhubEosoYWr0iqDFXDoISPCJ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/Victus/PycharmProjects/pythonProject/Task/Додаток"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Victus\PycharmProjects\pythonProject" />
+      <recent name="C:\Users\Victus\PycharmProjects\pythonProject\Task" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.Lost_task">
+    <configuration name="Lost_task" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="pythonProject" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Task/Project_Game" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Task/Project_Game/Lost_task.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Task_1" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="pythonProject" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="C:\Users\Victus\PycharmProjects\pythonProject\Task\Task_1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Task_17" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="pythonProject" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Task" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Task/Task_17.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Task_18" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="pythonProject" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Task" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Task/Task_18.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Task_19" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="pythonProject" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Task" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Task/Task_19.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_01" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="pythonProject" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Task" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Task/test_01.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.Lost_task" />
+        <item itemvalue="Python.Task_19" />
+        <item itemvalue="Python.Task_17" />
+        <item itemvalue="Python.Task_18" />
+        <item itemvalue="Python.test_01" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e706fc38-f04c-4e14-bd4f-f73ddcc4e93e" name="Changes" comment="" />
+      <created>1694537025432</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1694537025432</updated>
+    </task>
+    <servers />
+  </component>
+</project>
